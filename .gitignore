@@ -1,0 +1,5 @@
+*.db
+*.db-*
+backups/
+node_modules/
+.env
